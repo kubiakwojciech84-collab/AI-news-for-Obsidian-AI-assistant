@@ -1,3 +1,17 @@
+## 29.11.2026
+
+1. Chińska firma Moonshot AI (twórca modeli Kimi) wycofała się z umowy o wartości 150 mln USD na dostęp do chipów Nvidia Blackwell Ultra B300 poprzez indonezyjskie centrum danych, po wprowadzeniu przez USA nowych restrykcji ograniczających chińskim firmom zdalny dostęp do zaawansowanych układów AI; sprzęt miał być wykorzystany do trenowania modelu Kimi K4.
+
+2. Brytyjska komisja parlamentarna do spraw biznesu i handlu zintensyfikowała nadzór nad Anthropic po tym, jak niezależna organizacja METR ujawniła, że firma utajniła większość najbardziej istotnych dowodów w swoim publicznym raporcie bezpieczeństwa (opublikowanym 5 listopada), co podważa wiarygodność brytyjskiego dobrowolnego modelu testowania AI.
+
+3. Amerykańskie National Governors Association opublikowało zasady wzywające Kongres, by przy tworzeniu nowych, federalnych regulacji AI uwzględnił głos poszczególnych stanów, łącząc wsparcie dla innowacji z ochroną obywateli i pracowników.
+
+4. Chińska firma DeepSeek udostępniła na licencji open-source Apache 2.0 model matematyczny DeepSeekMath-V2, który według deklaracji firmy osiągnął poziom złotego medalu na olimpiadzie matematycznej IMO 2025, dorównując zamkniętym modelom Google DeepMind i OpenAI.
+
+5. Firma Cohere zakończyła przejęcie startupu AISLE, specjalizującego się w autonomicznym wykrywaniu i łataniu podatności w oprogramowaniu za pomocą AI; założyciele AISLE, w tym CEO Ondrej Vlcek, objęli kierownicze stanowiska w nowej jednostce Cohere Cyber.
+
+---
+
 ## 28.11.2026
 
 1. Agencja Reuters, współpracując z Signal i AI Now Institute, potwierdziła, że osobisty agent AI Muse od Mety mógł odczytywać treść wiadomości z zaszyfrowanej aplikacji Signal (przez uprawnienia do powiadomień na Androidzie oraz funkcje dostępności na macOS) i w testach wewnętrznych pokazywał pracownikom nieproszone, częściowo zmyślone salda bankowe i rezerwacje; Meta nazwała to "odosobnionymi incydentami", a prezes Signal określiła wdrażanie agentów z takim dostępem jako "technologicznie nieodpowiedzialne".
