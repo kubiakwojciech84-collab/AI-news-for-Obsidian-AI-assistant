@@ -1,3 +1,17 @@
+## 30.11.2026
+
+1. Google podpisało z SpaceX umowę o wartości ok. 920 mln USD miesięcznie na dostęp do około 110 tys. GPU Nvidia (wraz z CPU i pamięcią) z centrów danych xAI, obowiązującą od października 2026 do czerwca 2029; umowę ujawniono w dokumentach SEC, a Google określiło ją jako "krótkoterminowe, pomostowe" zwiększenie mocy obliczeniowej wobec popytu przewyższającego wewnętrzne prognozy.
+
+2. Według doniesień CNN z 29 listopada, przewodniczący komisji wywiadu Izby Reprezentantów USA wezwał, by trwające śledztwo w sprawie Nvidii i singapurskiej firmy Megaspeed skoncentrowało się na Alice Huang, podejrzewanej o związki z chińskim wywiadem; sprawa zbiega się z wyznaczonym na 1 grudnia przesłuchaniem Jensena Huanga przed Kongresem, miesiąc po jego tymczasowej dymisji (12 listopada) i powrocie na stanowisko CEO Nvidii (23 listopada).
+
+3. Amerykański Departament Handlu (BIS) wprowadził wymóg licencji na eksport zaawansowanych chipów AI do Indonezji, Malezji, Singapuru, Tajlandii i Brazylii, uznanych za kraje wysokiego ryzyka reeksportu do Chin, obejmując też zdalny dostęp do zagranicznych centrów danych wykorzystywanych przez firmy z Chin; nowa reguła formalnie zastępuje wycofane zasady z czasów administracji Bidena (tzw. AI Diffusion Rule).
+
+4. Banki Bank of America, Citigroup i Morgan Stanley wraz z funduszem Blackstone zobowiązały się do sfinansowania zakupu akceleratorów AI Broadcom o wartości 63 mld USD, które za pośrednictwem nowej spółki celowej (SPV) zostaną wydzierżawione Anthropicowi; dostawy sprzętu mają się zacząć w 2027 r., a Broadcom zapewnia częściowe gwarancje spłaty dla wierzycieli.
+
+5. Komitet Polityki Finansowej Banku Anglii ostrzegł, że inwestycje w AI finansowane długiem (szacowane przez analityków na ok. 4,1 bln USD w latach 2026-2030) zwiększają ryzyko dla stabilności finansowej ze względu na rosnącą dźwignię i nieprzejrzyste "okrężne" struktury finansowania; gubernator Andrew Bailey porównał sytuację do bańki internetowej, ostrzegając przed gwałtowną korektą wycen spółek technologicznych.
+
+---
+
 ## 29.11.2026
 
 1. Chińska firma Moonshot AI (twórca modeli Kimi) wycofała się z umowy o wartości 150 mln USD na dostęp do chipów Nvidia Blackwell Ultra B300 poprzez indonezyjskie centrum danych, po wprowadzeniu przez USA nowych restrykcji ograniczających chińskim firmom zdalny dostęp do zaawansowanych układów AI; sprzęt miał być wykorzystany do trenowania modelu Kimi K4.
