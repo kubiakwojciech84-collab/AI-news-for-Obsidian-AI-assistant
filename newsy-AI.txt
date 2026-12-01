@@ -1,3 +1,17 @@
+## 01.12.2026
+
+1. Anthropic ogłosiło przesunięcie treningu swojego następnego flagowego modelu o ok. sześć tygodni (z listopada na styczeń), tłumacząc to potrzebą lepszego zabezpieczenia wag modelu i dopracowania jego dostosowania (alignment); firma zapewnia, że decyzji nie wywołał żaden incydent bezpieczeństwa.
+
+2. CEO Anthropic Dario Amodei wezwał Kongres USA do wprowadzenia obowiązkowych regulacji bezpieczeństwa AI dla czołowych firm, w tym niezależnych testów, ocen ryzyka i nadzoru nad rozwojem najbardziej zaawansowanych modeli; OpenAI tego samego dnia przedstawiło własne dwie fundamentalne zasady dla branżowych standardów bezpieczeństwa, dołączając do apelu o "ograniczenie prędkości" rozwoju AI.
+
+3. Szef Google DeepMind Koray Kavukcuoglu przypisał rekordowe tempo wydawania najnowszych modeli Gemini 4 (Argon, Carbon, Hydrogen i Neon) mechanizmowi rekursywnego samodoskonalenia AI, dzięki któremu Google wróciło na szczyt branżowych benchmarków, wyprzedzając pod tym względem zwalniający Anthropic.
+
+4. Chiński startup Manus, twórca autonomicznych agentów AI, pozyskał ponad 500 mln USD od funduszy Boyu Capital i IDG, po tym jak władze w Pekinie zablokowały wcześniejszą umowę inwestycyjną firmy z Metą o wartości ok. 2 mld USD.
+
+5. Chińska firma DeepSeek zbliża się do wyceny na poziomie ok. 74 mld USD w nowej rundzie finansowania, co ma być krokiem w stronę potencjalnego debiutu giełdowego w Szanghaju w 2027 roku.
+
+---
+
 ## 30.11.2026
 
 1. Google podpisało z SpaceX umowę o wartości ok. 920 mln USD miesięcznie na dostęp do około 110 tys. GPU Nvidia (wraz z CPU i pamięcią) z centrów danych xAI, obowiązującą od października 2026 do czerwca 2029; umowę ujawniono w dokumentach SEC, a Google określiło ją jako "krótkoterminowe, pomostowe" zwiększenie mocy obliczeniowej wobec popytu przewyższającego wewnętrzne prognozy.
