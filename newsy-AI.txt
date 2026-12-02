@@ -1,3 +1,17 @@
+## 02.12.2026
+
+1. Amazon zaprezentował na konferencji AWS re:Invent model Ergo — otwarty (open-weight) model z 1,1 bln parametrów (55 mld aktywnych) do zadań agentowych i programistycznych; ceny w Amazon Bedrock (1 USD / 3 USD za mln tokenów wejścia/wyjścia) mają konkurować z tanimi chińskimi modelami, takimi jak DeepSeek, MiniMax czy Z.ai.
+
+2. Na tej samej konferencji ogłoszono, że model Claude firmy Anthropic po raz pierwszy można wdrożyć lokalnie, we własnej infrastrukturze klienta, dzięki usłudze AWS AI Factories i Bedrock Managed Agents — ma to przyciągnąć organizacje, które nie mogą przesyłać wrażliwych danych do chmury publicznej.
+
+3. OpenAI i Amazon rozszerzyły umowę o moc obliczeniową: w ramach nowej rundy finansowania o wartości 110 mld USD (z udziałem Nvidii i SoftBanku) OpenAI zobowiązało się do wykorzystania 2 GW mocy opartej na niestandardowych układach Trainium, powiększając listopadowy kontrakt z AWS o wartości 38 mld USD o kolejne 100 mld USD rozłożone na 8 lat; Sam Altman dołączył do keynote AWS re:Invent.
+
+4. Były CEO Nvidii Jensen Huang zeznawał 1 grudnia za zamkniętymi drzwiami przed komisjami Izby Reprezentantów USA w sprawie rzekomych chińskich powiązań szpiegowskich Alice Huang (Megaspeed); zaprzeczył, że przekazywał jej poufne informacje lub że Megaspeed przekierowywał zakazane chipy do Chin, co republikański kongresman skrytykował jako "świadomą ślepotę" wobec zagrożeń dla bezpieczeństwa narodowego.
+
+5. Z dniem 2 grudnia w Unii Europejskiej wchodzą w życie kolejne przepisy AI Act: zakaz systemów generujących treści seksualne bez zgody przedstawionych osób (deepfake) oraz materiały CSAM, a także obowiązek znakowania treści syntetycznych wprowadzonych na rynek przed sierpniem 2026 (art. 50).
+
+---
+
 ## 01.12.2026
 
 1. Anthropic ogłosiło przesunięcie treningu swojego następnego flagowego modelu o ok. sześć tygodni (z listopada na styczeń), tłumacząc to potrzebą lepszego zabezpieczenia wag modelu i dopracowania jego dostosowania (alignment); firma zapewnia, że decyzji nie wywołał żaden incydent bezpieczeństwa.
