@@ -1,3 +1,17 @@
+## 03.12.2026
+
+1. Senator Bernie Sanders ogłosił na forum Senatu USA "stan nadzwyczajny" w związku z rozwojem AI, powołując się na ostrzeżenia Geoffreya Hintona i Yoshua Bengio o ryzyku egzystencjalnym oraz na wypowiedzi Daria Amodeia, Elona Muska i Alexandra Wanga; zapowiedział na 2027 r. ponowne wniesienie ustawy wprowadzającej pauzę w rozwoju zaawansowanej AI i zakaz superinteligencji.
+
+2. Dyrektor prawny Nvidii Tim Teter złożył 2 grudnia zamknięte zeznania przed komisjami Izby Reprezentantów USA ds. Chin i wywiadu w sprawie kontaktów firmy z singapurskim Megaspeed; według Bloomberga latem 2025 r. interweniował w Departamencie Handlu w sprawie zatrzymanej w Singapurze Alice Huang, co nasila pytania o rolę Nvidii w możliwym przemycie zaawansowanych chipów AI do Chin.
+
+3. Databricks prowadzi rozmowy o nowej rundzie finansowania o wartości do 3 mld USD przy wycenie na poziomie 232 mld USD (pre-money), z TPG jako potencjalnym liderem rundy — to kolejny skok wyceny po sierpniowej rundzie 5 mld USD przy wycenie 190 mld USD.
+
+4. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI i Oracle wydały wspólne oświadczenie wzywające do przyspieszenia migracji na kryptografię postkwantową według standardów NIST; krok ten nastąpił po badaniach Anthropic, w których model Claude (Mythos Preview) samodzielnie odkrył nową symetrię osłabiającą schemat podpisu kryptograficznego HAWK, choć firma zapewnia, że odkrycie nie ma praktycznego wpływu na obecne systemy bezpieczeństwa.
+
+5. Według danych amerykańskiego Census Bureau cytowanych przez Bloomberga, miesięczne wydatki na budowę centrów danych w USA sięgnęły w październiku rocznego tempa 105,2 mld USD, przekraczając po raz pierwszy poziom 100 mld USD, co odzwierciedla gwałtowną skalę inwestycji infrastrukturalnych napędzanych boomem na AI.
+
+---
+
 ## 02.12.2026
 
 1. Amazon zaprezentował na konferencji AWS re:Invent model Ergo — otwarty (open-weight) model z 1,1 bln parametrów (55 mld aktywnych) do zadań agentowych i programistycznych; ceny w Amazon Bedrock (1 USD / 3 USD za mln tokenów wejścia/wyjścia) mają konkurować z tanimi chińskimi modelami, takimi jak DeepSeek, MiniMax czy Z.ai.
