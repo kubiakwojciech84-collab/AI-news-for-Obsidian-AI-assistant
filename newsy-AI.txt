@@ -1,3 +1,17 @@
+## 04.12.2026
+
+1. Dyrektor generalny Nvidii Jensen Huang zeznawał 3 grudnia publicznie przed senacką Komisją Bankowości ("Protecting America's AI Advantage") i przyznał, że chipy AI Nvidii były przemycane do Chin, choć zaprzeczył, by singapurska firma Megaspeed brała w tym udział; komisja zakończyła ponad trzygodzinne przesłuchanie głosowaniem za wezwaniem do złożenia zeznań sekretarza handlu Howarda Lutnicka.
+
+2. Chińskie Ministerstwo Handlu ogłosiło 30 listopada nowe kontrole eksportowe, które od 29 grudnia 2026 r. obejmą licencjonowaniem zaawansowane roboty kroczące oraz podzespoły takie jak zintegrowane stawy i "zręczne" dłonie, powołując się na względy bezpieczeństwa narodowego; to odpowiedź na wcześniejsze amerykańskie restrykcje importowe wobec chińskich robotów humanoidalnych.
+
+3. W sądzie upadłościowym w Delaware trwa rozprawa (3-4 grudnia) dotycząca sprzedaży aktywów zbankrutowanej platformy Character.AI; konkurują oferty 20 mln USD od Disneya oraz 10 mln USD od spółki Smirks and Pangs (wspieranej przez Octave Advisors) za dane czatów ponad 21 mln użytkowników, w tym 2,1 mln nieletnich, czemu przeciwstawia się koalicja 42 prokuratorów generalnych stanów.
+
+4. Amazon potwierdził przejęcie technologii i zespołu izraelskiego startupu Decart za szacowane 7,5 mld USD; umowa ma wzmocnić izraelski dział chipowy firmy, Annapurna Labs, dzięki oprogramowaniu optymalizującemu wnioskowanie AI (Decart Optimization Stack), co ma ograniczyć zależność klientów od droższych układów Nvidii.
+
+5. Nvidia wstrzymała sprzedaż licencjonowanych chipów H200 do Chin mimo wcześniejszej zgody amerykańskich władz, a około 600 tys. takich układów pozostaje zablokowanych w Hongkongu w oczekiwaniu na chińską zgodę importową, podczas gdy Huawei systematycznie zwiększa udział swoich chipów Ascend na rynku krajowym.
+
+---
+
 ## 03.12.2026
 
 1. Senator Bernie Sanders ogłosił na forum Senatu USA "stan nadzwyczajny" w związku z rozwojem AI, powołując się na ostrzeżenia Geoffreya Hintona i Yoshua Bengio o ryzyku egzystencjalnym oraz na wypowiedzi Daria Amodeia, Elona Muska i Alexandra Wanga; zapowiedział na 2027 r. ponowne wniesienie ustawy wprowadzającej pauzę w rozwoju zaawansowanej AI i zakaz superinteligencji.
