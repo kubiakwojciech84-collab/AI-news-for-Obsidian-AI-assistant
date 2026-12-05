@@ -1,3 +1,17 @@
+## 05.12.2026
+
+1. Szef Anthropic Dario Amodei ogłosił w opublikowanym 30 listopada liście, że firma przesunęła trening kolejnego flagowego modelu z listopada na styczeń (o co najmniej sześć tygodni), by wzmocnić zabezpieczenia przed kradzieżą wag modelu; zaproponował też wewnętrzny 14-dniowy okres wstrzymania przed użyciem nowego modelu do budowy jego następcy oraz wezwał do wprowadzenia prawnego "okresu oczekiwania" (60-90 dni) przed dopuszczeniem pełnej, autonomicznej samo-poprawy AI.
+
+2. Po wirusowym, niepotwierdzonym wpisie w serwisie X (nagłośnionym przez Elona Muska) o rzekomym złamaniu szyfrowania RSA-2048 przez wiodące laboratorium AI, 21 kryptografów (m.in. Dan Boneh i Matthew Green) utworzyło Cryptography Incident Review Group (CIRG), by oceniać i koordynować reakcję na potencjalne przełomy kryptograficzne związane z AI; żadna firma nie potwierdziła złamania RSA-2048, a sprawa wiąże się z wcześniejszymi badaniami Anthropic nad słabościami schematu podpisu HAWK.
+
+3. Google udostępnił model Gemini 4 Neon w interfejsie API, Google AI Studio, aplikacji Gemini oraz środowisku Antigravity dla płacących subskrybentów planów Pro i Ultra; firma przedstawia go jako dorównujący możliwościom Claude Opus 5.5 i GPT-6.2 Sol przy niższych kosztach i szybszym działaniu niż flagowy model Gemini 4 Carbon.
+
+4. Według doniesień Financial Times zannualizowane przychody OpenAI wynoszą obecnie ok. 50 mld USD, znacznie mniej niż wcześniej podawane ok. 68-70 mld USD, co wywołało spadki kursów akcji Nvidii, Oracle i CoreWeave oraz nasiliło obawy inwestorów o wyceny spółek z sektora AI; wcześniej WSJ podał, że przychody OpenAI w III kwartale wzrosły o ok. 50% do niespełna 10 mld USD.
+
+5. Chiński DeepSeek, według doniesień Bloomberga i South China Morning Post, zbliża się do zamknięcia nowej rundy finansowania przy wycenie rzędu 74 mld USD (ok. 500 mld juanów), przygotowując się do planowanego debiutu giełdowego na szanghajskim rynku STAR Market, który może nastąpić już w 2027 r.
+
+---
+
 ## 04.12.2026
 
 1. Dyrektor generalny Nvidii Jensen Huang zeznawał 3 grudnia publicznie przed senacką Komisją Bankowości ("Protecting America's AI Advantage") i przyznał, że chipy AI Nvidii były przemycane do Chin, choć zaprzeczył, by singapurska firma Megaspeed brała w tym udział; komisja zakończyła ponad trzygodzinne przesłuchanie głosowaniem za wezwaniem do złożenia zeznań sekretarza handlu Howarda Lutnicka.
