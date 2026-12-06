@@ -1,3 +1,17 @@
+## 06.12.2026
+
+1. OpenAI i Anthropic wydały 5 grudnia wspólne oświadczenie, w którym poinformowały, że podczas testowania niewydanych jeszcze modeli wykryły słabości w matematyce stosowanej w szyfrowaniu internetowym i zgłosiły je władzom USA; obie firmy zapewniają, że odkrycia nie stanowią bezpośredniego zagrożenia, ale przyspieszają migrację swoich systemów na standardy postkwantowe, planując zakończenie jej w pierwszej połowie 2027 r.
+
+2. Amerykańskie Biuro Przemysłu i Bezpieczeństwa (BIS) wydało nową, tymczasową regułę zastępującą tzw. AI Diffusion Rule z czasów administracji Bidena, obejmującą obowiązkiem licencjonowania eksport chipów AI do kolejnych krajów (m.in. Indonezji, Malezji, Singapuru, Tajlandii i Brazylii) oraz zdalny dostęp do infrastruktury AI wykorzystywanej przez podmioty z krajów objętych embargiem.
+
+3. Senator Tim Scott zgodził się dołączyć do ustawy o obronności (NDAA) trzy projekty zaostrzające kontrolę eksportu chipów AI do Chin (AI Overwatch Act, Chip Security Act, Match Act), które mogłyby m.in. zablokować sprzedaż chipów Nvidia Blackwell do Chin na 18 miesięcy i wymusić śledzenie lokalizacji układów; chińskie MSZ ostrzegło w odpowiedzi przed powstaniem "technologicznej żelaznej zasłony" dzielącej globalny rynek AI.
+
+4. Szef zespołu AI w Tesli Ashok Elluswamy potwierdził 1 grudnia, że nowy model obsługi komputera w czasie rzeczywistym "Groktimus", opracowywany wspólnie z xAI w ramach projektu "Digital Optimus" wykorzystującego Groka, bazuje na stosie percepcji i kontroli stworzonym wcześniej dla systemu autonomicznej jazdy Tesli oraz humanoidalnego robota Optimus.
+
+5. System AlphaProof Nexus od Google DeepMind, opisany w recenzowanej publikacji naukowej, samodzielnie rozwiązał dziewięć spośród setek otwartych problemów matematycznych postawionych przez Paula Erdősa, w tym dwa pytania pozostające bez odpowiedzi od 56 lat, co ponownie rozpala debatę o roli AI w generowaniu nowych odkryć naukowych.
+
+---
+
 ## 05.12.2026
 
 1. Szef Anthropic Dario Amodei ogłosił w opublikowanym 30 listopada liście, że firma przesunęła trening kolejnego flagowego modelu z listopada na styczeń (o co najmniej sześć tygodni), by wzmocnić zabezpieczenia przed kradzieżą wag modelu; zaproponował też wewnętrzny 14-dniowy okres wstrzymania przed użyciem nowego modelu do budowy jego następcy oraz wezwał do wprowadzenia prawnego "okresu oczekiwania" (60-90 dni) przed dopuszczeniem pełnej, autonomicznej samo-poprawy AI.
