@@ -1,3 +1,17 @@
+## 08.12.2026
+
+1. OpenAI i Anthropic zaprezentowały 7-8 grudnia nowe metryki ("prędkościomierze") opisujące tempo rozwoju swoich modeli, rozszerzając wrześniowe propozycje Anthropic dotyczące mierzenia postępu AI; firmy nie uzgodniły jednak wspólnej jednostki pomiaru ani progu, po przekroczeniu którego rozwój modeli powinien zostać wyhamowany, więc same "liczniki" na razie nie przełożyły się na żadne twarde "hamulce".
+
+2. Według doniesień Fortune z 7 grudnia Narodowa Agencja Bezpieczeństwa USA (NSA) zacieśnia nadzór nad wiodącymi firmami AI i ich modelami w ramach dobrowolnych ram współpracy ustanowionych czerwcowym rozporządzeniem wykonawczym; zastępca dyrektora agencji Tim Kosiba powiedział, że NSA chce mieć dostęp "do wszystkich modeli" i zamierza z tego dostępu korzystać.
+
+3. Kanadyjska firma Cohere wydała 7 grudnia nową wersję otwartoźródłowego modelu transkrypcji mowy Transcribe 2 o niższym poziomie błędów rozpoznawania oraz jego lekki wariant Nano (450 mln parametrów), przeznaczony do pracy lokalnie na urządzeniach konsumenckich.
+
+4. DoorDash ogłosił 7 grudnia współpracę ze startupem Instinct, tworzącym autonomiczne agenty AI, w ramach której dostawy mają w coraz większym stopniu być koordynowane i realizowane przez samodzielnie działające systemy agentowe.
+
+5. Startup Baseten, dostawca infrastruktury do wnioskowania (inference) modeli AI, zamknął rundę finansowania Series G o wartości 3 mld USD przy wycenie 30 mld USD (2,3-krotny wzrost względem czerwca) z udziałem m.in. Nvidii, Sands Capital i Altimeter Capital; firma podała, że jej roczne przychody potroiły się od poprzedniej rundy.
+
+---
+
 ## 06.12.2026
 
 1. OpenAI i Anthropic wydały 5 grudnia wspólne oświadczenie, w którym poinformowały, że podczas testowania niewydanych jeszcze modeli wykryły słabości w matematyce stosowanej w szyfrowaniu internetowym i zgłosiły je władzom USA; obie firmy zapewniają, że odkrycia nie stanowią bezpośredniego zagrożenia, ale przyspieszają migrację swoich systemów na standardy postkwantowe, planując zakończenie jej w pierwszej połowie 2027 r.
