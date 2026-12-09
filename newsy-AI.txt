@@ -1,3 +1,17 @@
+## 09.12.2026
+
+1. Szef Anthropic Dario Amodei oświadczył 7 grudnia, że poparłby globalne, weryfikowalne wstrzymanie rozwoju najbardziej zaawansowanej AI, ale tylko pod warunkiem przystąpienia do niego także Chin; ocenił szanse na chińską zgodę jako bardzo niskie i opowiedział się za stopniowym "globalnym zwolnieniem tempa" opartym na kontroli eksportu chipów, zacieśnieniu bezpieczeństwa laboratoriów i regulacjach w krajach demokratycznych, co chiński MSZ skrytykował jako "sianie paniki".
+
+2. Startup Cognition, twórca agenta programistycznego Devin, zamknął 3 grudnia rundę finansowania o wartości ponad 3 mld USD przy wycenie 78 mld USD (trzykrotny wzrost względem maja) z udziałem m.in. Founders Fund, General Catalyst i Lightspeed; firma podała, że jej roczny przychód wzrósł od września z ok. 900 mln do ponad 1,4 mld USD.
+
+3. Firma bezpieczeństwa sieciowego F5 ogłosiła przejęcie nowojorskiego startupu Zenity, specjalizującego się w zabezpieczaniu agentów AI, za ok. 700 mln USD; narzędzie Zenity monitoruje uprawnienia i działania agentów AI w organizacjach i blokuje działania odbiegające od ich zadań, a transakcja to już trzecie przejęcie F5 w obszarze bezpieczeństwa AI w ciągu ok. 15 miesięcy.
+
+4. OpenAI potwierdziło, że 11 grudnia wycofa z ChatGPT starsze tryby głosowe Advanced Voice i Standard Voice na rzecz nowszego trybu Live (GPT-Live) uruchomionego w lipcu 2026 r.; historia rozmów zostanie zachowana, a użytkownicy korzystający dotąd ze starszych trybów zostaną automatycznie przełączeni na Live.
+
+5. OpenAI opublikowało 4 grudnia w swoim repozytorium badawczym preprint opisywany jako obalenie gładkiej czterowymiarowej hipotezy Poincarégo, wygenerowany przez nieujawniony model wewnętrzny; jak dotąd (stan na 5 grudnia) żaden niezależny topolog nie zweryfikował wyniku, a narzędzia do formalnej weryfikacji (Lean) nie zostały na nim uruchomione, co budzi ostrożność co do wiarygodności odkrycia.
+
+---
+
 ## 08.12.2026
 
 1. OpenAI i Anthropic zaprezentowały 7-8 grudnia nowe metryki ("prędkościomierze") opisujące tempo rozwoju swoich modeli, rozszerzając wrześniowe propozycje Anthropic dotyczące mierzenia postępu AI; firmy nie uzgodniły jednak wspólnej jednostki pomiaru ani progu, po przekroczeniu którego rozwój modeli powinien zostać wyhamowany, więc same "liczniki" na razie nie przełożyły się na żadne twarde "hamulce".
