@@ -1,3 +1,17 @@
+## 10.12.2026
+
+1. Według źródła Associated Press cytowanego 9-10 grudnia, ataki wykorzystujące AI uderzyły w systemy ubezpieczeń na wypadek bezrobocia w co najmniej 17 stanach USA w ciągu sześciu dni, a co najmniej kilka stanów (m.in. Wisconsin) wyłączyło swoje portale; zaobserwowano skok fałszywych wniosków na nazwiska osób zmarłych oraz masowe zmiany danych e-mail i bankowych wnioskodawców.
+
+2. Broadcom podał 9 grudnia wyniki za IV kwartał roku fiskalnego 2026: przychody z półprzewodników AI wyniosły 22,3 mld USD, wzrost o 245% rok do roku, a firma podniosła prognozę na I kwartał roku fiskalnego 2027 do 26 mld USD z tego segmentu.
+
+3. Google ogłosił 9 grudnia globalne rozszerzenie agenta Gemini Enterprise o wyspecjalizowane "mini-agenty" oraz routing do wielu modeli - administratorzy mogą już korzystać z modeli Anthropic Claude Opus 5.5 i Sonnet 5.5, a modele OpenAI mają trafić do podglądu w agencie w kolejnym tygodniu.
+
+4. Z opóźnionego zgłoszenia 10-Q Nvidii (dot. kwartału zakończonego 25 października) wynika, że zarząd 8 listopada otworzył niezależne śledztwo w sprawie relacji CEO Jensena Huanga z byłym menedżerem firmy Megaspeed oraz możliwych naruszeń kontroli eksportu, a dokument wskazuje też na istotne słabości kontroli wewnętrznej nad raportowaniem finansowym i odpis 0,4 mld USD z powodu nadmiarowych zapasów chipów H200.
+
+5. Kongres USA kontynuuje prace nad pakietem ustaw zaostrzających kontrolę eksportu chipów AI (AI OVERWATCH Act, MATCH Act, Chip Security Act), dołączonym do projektu ustawy obronnej NDAA na rok fiskalny 2027; przepisy mają dać Kongresowi większy wpływ na decyzje o eksporcie najbardziej wydajnych chipów AI do krajów takich jak Chiny, ale ich ostateczne uchwalenie nie jest jeszcze potwierdzone.
+
+---
+
 ## 09.12.2026
 
 1. Szef Anthropic Dario Amodei oświadczył 7 grudnia, że poparłby globalne, weryfikowalne wstrzymanie rozwoju najbardziej zaawansowanej AI, ale tylko pod warunkiem przystąpienia do niego także Chin; ocenił szanse na chińską zgodę jako bardzo niskie i opowiedział się za stopniowym "globalnym zwolnieniem tempa" opartym na kontroli eksportu chipów, zacieśnieniu bezpieczeństwa laboratoriów i regulacjach w krajach demokratycznych, co chiński MSZ skrytykował jako "sianie paniki".
