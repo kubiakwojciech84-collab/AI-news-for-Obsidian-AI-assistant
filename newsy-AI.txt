@@ -1,3 +1,17 @@
+## 20.12.2026
+
+1. Według doniesień Forbes z 15 grudnia Google i Anthropic wstrzymały współpracę ze startupem danych treningowych Mercor (wyceniany na 20 mld USD) po cyberataku z końca listopada, który na kilka dni sparaliżował platformę Mercor Studio i naraził dane kontrahentów; część źródeł wiąże pauzę także ze sporem wokół zarzutów, że Mercor pomagał chińskim laboratoriom AI kopiować amerykańskie modele, choć inne źródła to dementują.
+
+2. Anthropic forsuje w Kongresie USA projekt federalnej ustawy o bezpieczeństwie AI, który wprowadzałby niezależnych, rejestrowanych w Departamencie Handlu ewaluatorów oceniających modele powyżej określonego progu mocy obliczeniowej oraz dawałby rządowi uprawnienia do blokowania modeli przy wiarygodnych dowodach ryzyka katastroficznego (broń biologiczna, utrata kontroli nad systemem, cyberataki); Dario Amodei spodziewa się poważnych prac legislacyjnych w Kongresie od stycznia 2027.
+
+3. Sam Altman przedstawił 14 grudnia na szczycie G20 na Florydzie propozycję utworzenia nowej federalnej agencji nadzorującej najbardziej zaawansowane systemy AI, działającej równolegle z podobnym ciałem międzynarodowym; opowiada się za rządowym nadzorem nad "frontier capabilities", ale przeciw obowiązkowi uzyskiwania zgody rządu przed wydaniem mniejszych modeli, proponując zamiast tego większe finansowanie testów.
+
+4. OpenAI wypuściło 11 grudnia model GPT-6.3 Astra - pierwszy z rodziny Astra obsługujący natywnie dźwięk i obraz wideo oraz tryb "persistent" w API Responses pozwalający na ciągłe rozumowanie przez do 24 godzin; według Artificial Analysis model zajął 2. miejsce w Intelligence Index (tuż za Claude Fable 5.2) przy ok. 4x niższym koszcie za zadanie, a OpenAI zaostrzyło jednocześnie domyślne ograniczenia dot. ryzykownych zapytań cyberbezpieczeństwa.
+
+5. Startup Exa, tworzący wyszukiwarkę webową dla agentów AI, zamknął 9 grudnia rundę Series D o wartości 500 mln USD przy wycenie 7 mld USD (ponad trzykrotny wzrost w ciągu siedmiu miesięcy) z udziałem Menlo Ventures (lider), TCV, Tiger Global i Sapphire Ventures; firma przekroczyła 100 mln USD rocznego przychodu po ponad dziesięciokrotnym wzroście w każdym z ostatnich trzech lat.
+
+---
+
 ## 10.12.2026
 
 1. Według źródła Associated Press cytowanego 9-10 grudnia, ataki wykorzystujące AI uderzyły w systemy ubezpieczeń na wypadek bezrobocia w co najmniej 17 stanach USA w ciągu sześciu dni, a co najmniej kilka stanów (m.in. Wisconsin) wyłączyło swoje portale; zaobserwowano skok fałszywych wniosków na nazwiska osób zmarłych oraz masowe zmiany danych e-mail i bankowych wnioskodawców.
