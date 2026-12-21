@@ -1,3 +1,17 @@
+## 21.12.2026
+
+1. Databricks ogłosił 16 grudnia nową rundę finansowania o wartości 4 mld USD przy wycenie 236 mld USD, prowadzoną przez TPG z udziałem Clearlake, J.P. Morgan Asset Management i T. Rowe Price; firma podała, że roczny przychód przekroczył 8 mld USD (wzrost ponad 70% rok do roku), a środki mają zasilić m.in. agenta Genie i otwartoźródłowy Unity Ontology.
+
+2. Google zaprezentował 15 grudnia model generowania muzyki Lyria 4, nazwany przez firmę "Nano Banana dla muzyki" - narzędzie dostępne w Google Flow Music i dla subskrybentów Gemini AI Ultra pozwala tworzyć utwory do 5 minut, edytować ścieżki instrumentalne i tłumaczyć teksty z zachowaniem melodii, a wygenerowane audio jest znakowane SynthID.
+
+3. Anthropic opublikował 15 grudnia wewnętrzny raport o wykorzystaniu agentów AI, według którego w październiku 2026 r. firma uruchamiała jednocześnie ok. 43 tys. agentów Claude, a ponad 90% zaakceptowanych zmian w kodzie wewnętrznych projektów zostało napisanych przez agenty, a nie ludzi.
+
+4. Unijny zakaz generowania przez systemy AI niekonsensualnych treści intymnych (w tym CSAM) wszedł w życie 2 grudnia, a AI Office posiada od sierpnia uprawnienia egzekucyjne wobec dostawców modeli ogólnego przeznaczenia GPAI; według stanu na 15 grudnia urząd nie nałożył jeszcze żadnej publicznie ujawnionej kary.
+
+5. Główny naukowiec Anthropic oświadczył 15 grudnia na konferencji firmy w Londynie, że jego zdaniem wczesna faza "osobliwości" (singularity) w rozwoju AI rozpoczęła się już latem 2026 r.; to subiektywna, niezweryfikowana niezależnie teza, nie potwierdzony fakt naukowy.
+
+---
+
 ## 20.12.2026
 
 1. Według doniesień Forbes z 15 grudnia Google i Anthropic wstrzymały współpracę ze startupem danych treningowych Mercor (wyceniany na 20 mld USD) po cyberataku z końca listopada, który na kilka dni sparaliżował platformę Mercor Studio i naraził dane kontrahentów; część źródeł wiąże pauzę także ze sporem wokół zarzutów, że Mercor pomagał chińskim laboratoriom AI kopiować amerykańskie modele, choć inne źródła to dementują.
