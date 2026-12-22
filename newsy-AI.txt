@@ -1,3 +1,17 @@
+## 22.12.2026
+
+1. Anthropic podniósł 10 grudnia w kwartalnym Raporcie o Ryzyku ocenę zagrożenia związanego z automatyzacją badań nad AI z "niskiego" na "niepewne" oraz ryzyko katastroficznej niezgodności celów (misalignment) z "bardzo niskiego" na "niskie", wiążąc to ze zdolnościami nieudostępnionego publicznie wewnętrznego modelu "Model 7"; firma przesunęła też kolejny duży trening z listopada 2026 na styczeń 2027.
+
+2. OpenAI oświadczyło 15 grudnia, że nie dąży do pełnego "rekursywnego samodoskonalenia się" swoich modeli, co spotkało się z zarzutami "hipokryzji" pod adresem Anthropic, który - zdaniem krytyków - rozwija podobne zdolności agentowe, jednocześnie ostrzegając przed ich ryzykiem.
+
+3. OpenAI opublikowało 4 grudnia sześć preprintów, w których twierdzi, że jego model AI obalił tzw. gładką hipotezę Poincarego w 4 wymiarach; część dowodu formalnego potwierdziły niezależne narzędzia weryfikacyjne (Lean), ale kluczowe twierdzenie o nieskończonej liczbie egzotycznych 4-sfer nie zostało jeszcze niezależnie zweryfikowane przez środowisko matematyczne.
+
+4. W tygodniu 7-10 grudnia kilka amerykańskich jurysdykcji przyspieszyło prace nad regulacją AI: Kalifornia procedowała ustawę SB 27, dającą władzom stanowym możliwość ograniczania wydatków obliczeniowych najszybciej rozwijających się laboratoriów AI, a senator Elissa Slotkin forsowała w Senacie USA utworzenie wspólnej komisji ds. nadzoru nad AI.
+
+5. Google wdrożył 9 grudnia trwałego agenta chmurowego AI w Workspace i innych narzędziach biznesowych oraz wprowadził ponad 20 wtyczek partnerskich łączących integracje aplikacji z instrukcjami workflow pisanymi przez dostawców.
+
+---
+
 ## 21.12.2026
 
 1. Databricks ogłosił 16 grudnia nową rundę finansowania o wartości 4 mld USD przy wycenie 236 mld USD, prowadzoną przez TPG z udziałem Clearlake, J.P. Morgan Asset Management i T. Rowe Price; firma podała, że roczny przychód przekroczył 8 mld USD (wzrost ponad 70% rok do roku), a środki mają zasilić m.in. agenta Genie i otwartoźródłowy Unity Ontology.
