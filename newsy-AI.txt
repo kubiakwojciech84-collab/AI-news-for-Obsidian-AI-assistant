@@ -1,3 +1,17 @@
+## 23.12.2026
+
+1. Google, OpenAI i Meta w tym samym tygodniu (18 grudnia) wypuściły nowe modele: Google udostępnił Gemini Helium (następcę Gemini 4 Hydrogen), OpenAI wprowadził GPT-Live-1.2 z rozumieniem wideo na żywo w ChatGPT, a Meta opublikowała na otwartej licencji Apache 2.0 model Muse Glimmer 1.5 (30 mld parametrów) przeznaczony do pracy na sprzęcie konsumenckim.
+
+2. Brytyjski urząd antymonopolowy CMA wydał 14 grudnia decyzję tymczasową nakazującą Meta utrzymanie dostępu konkurencyjnych agentów AI do WhatsAppa na dotychczasowych warunkach, w odpowiedzi na obawy, że firma ograniczała rywali promując własnego agenta Muse; to rozstrzygnięcie zabezpieczające, nie wyrok w sprawie.
+
+3. Prokuratorzy generalni czterech amerykańskich stanów (Rhode Island, Nowy Meksyk, Kentucky, New Hampshire) złożyli 16 grudnia pozew przeciwko OpenAI, Anthropic, Google, Meta i podmiotom powiązanym ze SpaceX oraz czterem chińskim firmom (DeepSeek, Alibaba, Moonshot AI, Z.AI), domagając się wstrzymania trenowania i udostępniania modeli wysokiego ryzyka do czasu niezależnej oceny bezpieczeństwa; zarzuty obejmują m.in. działalność "nadzwyczaj niebezpieczną" i naruszenia COPPA.
+
+4. Google zgodził się 16-17 grudnia na rekordową ugodę z amerykańską FTC w wysokości 1 mld USD w związku z naruszeniem przepisów o prywatności dzieci (COPPA) - firma domyślnie udostępniała chatbota Gemini dzieciom poniżej 13 lat; w ramach ugody szkoły i rodzice na całym świecie zyskają możliwość wyłączenia funkcji AI (w tym AI Overview) w wyszukiwarce bez utraty dostępu do klasycznych wyników.
+
+5. Producent infrastruktury sieciowej F5 ogłosił przejęcie izraelskiego startupu Zenity, specjalizującego się w bezpieczeństwie i nadzorze nad agentami AI, za ok. 700 mln USD (finansowane gotówką i kredytem do 500 mln USD); Zenity ma zostać włączone do platformy F5 AI Security Platform, a transakcja ma się zamknąć w kolejnych kwartałach.
+
+---
+
 ## 22.12.2026
 
 1. Anthropic podniósł 10 grudnia w kwartalnym Raporcie o Ryzyku ocenę zagrożenia związanego z automatyzacją badań nad AI z "niskiego" na "niepewne" oraz ryzyko katastroficznej niezgodności celów (misalignment) z "bardzo niskiego" na "niskie", wiążąc to ze zdolnościami nieudostępnionego publicznie wewnętrznego modelu "Model 7"; firma przesunęła też kolejny duży trening z listopada 2026 na styczeń 2027.
