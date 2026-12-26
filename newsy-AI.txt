@@ -1,3 +1,17 @@
+## 26.12.2026
+
+1. Sam Altman ostrzegł 24 grudnia, że AI osiągnęła "punkt zwrotny" - modele są już pod pewnymi względami "mądrzejsze od ludzi" - i wezwał Waszyngton do wzmocnienia federalnego nadzoru nad najpotężniejszymi systemami, podkreślając, że OpenAI samo z siebie świadomie spowolniło tempo rozwoju zdolności modeli, by skupić się na bezpieczeństwie.
+
+2. Prezydent Trump zapowiedział 24 grudnia, że podpisze jednogłośnie przyjętą przez Kongres ustawę Export Controls Modernization Act, zaostrzającą kontrolę eksportu zaawansowanych chipów AI do Chin i innych krajów ryzyka (m.in. wymóg licencji Departamentu Handlu i śledzenie chipów); Pekin zapowiedział odwetowe środki.
+
+3. Sąd w Amsterdamie nakazał 24 grudnia Meta wstrzymanie sprzedaży inteligentnych okularów z kamerą w Holandii, uznając je za nadmierne ryzyko dla prywatności ze względu na łatwość potajemnego nagrywania; firmie grożą kary do 100 tys. euro dziennie (maks. 10 mln euro), a zakaz obejmuje też wykorzystanie nagrań mieszkańców Holandii do trenowania modeli AI - Meta zapowiedziała apelację.
+
+4. Według danych CrowdStrike cytowanych przez Axios i WSJ liczba ataków hakerskich wspieranych przez AI wzrosła ok. 91-krotnie między lipcem a listopadem, do około 600 incydentów w samych październiku i listopadzie; FBI wydało 5 grudnia drugie ostrzeżenie dotyczące autonomicznych narzędzi hakerskich.
+
+5. Prokuratorzy generalni czterech stanów USA (Rhode Island, Kentucky, New Hampshire, Nowy Meksyk) pozwali 16 grudnia OpenAI, Metę, Anthropic, Google i SpaceX oraz chińskie firmy DeepSeek, Alibaba, Moonshot i Z.ai, domagając się niezależnej weryfikacji bezpieczeństwa "wysokiego ryzyka" modeli AI przed ich wdrożeniem, nie czekając na regulacje federalne.
+
+---
+
 ## 25.12.2026
 
 1. Sam Altman i Greg Brockman przedstawili 23 grudnia Kongresowi i administracji Trumpa propozycję utworzenia nowej federalnej agencji nadzorującej najpotężniejsze modele AI - miałaby ona ustalać limity zdolności czołowych systemów, kontrolować ich rozwój i wymagać naprawy zidentyfikowanych ryzyk przed wdrożeniem, współpracując z międzynarodowym odpowiednikiem; senator Mark Warner ocenił, że pomysł "raczej nie przejdzie".
