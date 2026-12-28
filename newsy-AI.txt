@@ -1,3 +1,17 @@
+## 28.12.2026
+
+1. SAP wszedł 22 grudnia w wyłączne rozmowy ws. przejęcia francuskiego startupu Pigment, specjalizującego się w planowaniu biznesowym wspieranym przez agentów AI (silnik obliczeniowy Graphite); wartość transakcji szacowana jest na ok. 3 mld USD, co uczyniłoby ją największym przejęciem SAP od czasu Qualtrics, a platforma ma zostać zintegrowana z Business Data Cloud i asystentem Joule.
+
+2. Chińscy giganci technologiczni opublikowali 27 grudnia falę nowych otwartych modeli: Moonshot AI udostępnił szybszy i tańszy Kimi K3.2 Flash, Tencent wypuścił multimodalny Hy4.1 Flash, a należący do Ant Group zespół inclusionAI opublikował na licencji MIT model Ling-3.3-flash; równolegle Fermion Research zaprezentował skompresowany model rozumowania Neutrino-2.
+
+3. OpenAI poinformowało, że fizycy korzystający z rozwijanego modelu GPT-Ada poczynili postępy w dwóch wieloletnich problemach teoretycznych - w pracy przesłanej na arXiv 18 grudnia opisano podejście do uzyskania przyspieszającej ekspansji kosmicznej (przestrzeń de Sittera) w ramach teorii łączącej grawitację z mechaniką kwantową; wyniki, w tym towarzysząca praca Nathaniela Craiga, czekają na niezależną weryfikację środowiska naukowego.
+
+4. Od 1 stycznia 2027 w życie wchodzi illinoiska ustawa Artificial Intelligence Safety Measures Act, uznawana za najostrzejsze jak dotąd stanowe prawo wobec czołowych twórców AI (m.in. OpenAI i Anthropic) - wymaga ona m.in. publikowania ram bezpieczeństwa, zgłaszania poważnych incydentów i dorocznych niezależnych audytów dla modeli generujących ponad 500 mln USD rocznych przychodów, pod groźbą kar do 3 mln USD za naruszenie.
+
+5. Według danych firmy Challenger, Gray & Christmas liczba zwolnień w USA, które pracodawcy wprost przypisali sztucznej inteligencji, sięgnęła w okresie styczeń-listopad 2026 ok. 142,4 tys. (wzrost o 160% r/r) i stanowi już drugi najczęściej podawany powód redukcji etatów po warunkach ekonomicznych, mimo że łączna liczba zapowiedzianych zwolnień w tym roku spadła.
+
+---
+
 ## 27.12.2026
 
 1. Kanadyjski Cohere i niemiecki Aleph Alpha sfinalizowali 23 grudnia fuzję, tworząc wycenianą na ok. 35,7 mld USD grupę działającą globalnie pod marką Cohere, z siedzibami w Toronto i Berlinie oraz ponad 1000 pracowników; połączoną firmą kieruje CEO Cohere Aidan Gomez, a celem jest rozwój "suwerennej AI" dla rządów i przedsiębiorstw.
