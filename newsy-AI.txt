@@ -1,3 +1,17 @@
+## 30.12.2026
+
+1. Sony tuż przed świętami rozesłało graczom maile o 10. wersji polityki prywatności PlayStation (obowiązującej od 29 września), która po raz pierwszy wprost dopuszcza trenowanie modeli AI na danych użytkowników; dokument nie przewiduje dedykowanej opcji rezygnacji (opt-out), a jedyna zbliżona funkcja - tryb "Limited Data" - nie gwarantuje wyłączenia danych z treningu, co wywołało krytykę serwisów takich jak Gizmodo czy Eurogamer.
+
+2. Wspierany przez Ant Group chiński startup AI Robbyant poinformował 29 grudnia o pozyskaniu ok. 6 mld juanów (ok. 840 mln USD) w rundzie serii A od ponad 20 nienazwanych inwestorów strategicznych i finansowych - to jedna z większych chińskich rund finansowania AI w tym miesiącu.
+
+3. Elon Musk potwierdził 24 grudnia, że xAI/SpaceXAI wybrało do modelu Grok 4.8 wariant oparty na 1,8-bilionowym "pętlowym" (looped) modelu, który w wewnętrznych testach pokonał nieskompresowaną wersję liczącą 1,7 bln parametrów; według nieoficjalnych doniesień premiera (pierwotnie zapowiadana jako Grok 4.9) miała nastąpić ok. 29 grudnia, jednak jeszcze 30 grudnia oficjalna strona i dokumentacja API xAI wskazywały jako flagowy model wciąż Groka 4.7.
+
+4. Startup Inco AI ogłosił 28 grudnia pozyskanie 45 mln USD w rundzie seed (B Capital, E14, Tectonic) na rozwój stosu inferencyjnego, który automatycznie dostraja się do konkretnego modelu i układu obliczeniowego.
+
+5. Brytyjski Arondite, twórca oprogramowania misyjnego AI używanego w całym resorcie obrony Wielkiej Brytanii, zamknął 28 grudnia rundę serii A wartą 30 mln USD poprowadzoną przez fundusz HV.
+
+---
+
 ## 29.12.2026
 
 1. Google DeepMind wprowadził 27 grudnia w modelach Gemini Carbon i Neon filtry blokujące próby łamania powszechnie stosowanej kryptografii oraz osłabiania leżącej u jej podstaw matematyki, dołączając do podobnych zakazów wdrożonych wcześniej przez Anthropic (8 grudnia) i OpenAI (17 grudnia) w ich modelach.
