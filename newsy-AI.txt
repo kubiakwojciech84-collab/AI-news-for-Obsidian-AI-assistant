@@ -1,3 +1,17 @@
+## 31.12.2026
+
+1. Google wprowadził 18 grudnia model Gemini Helium jako szybszego i tańszego następcę Gemini Hydrogen, przeznaczonego do pracy w dużej skali i jako podagent w ramach większego modelu Gemini Neon; według wewnętrznych testów Google model wykonuje porównywalną liczbę zadań przy 32-39% mniejszym zużyciu tokenów, a na liście Code Arena WebDev awansował o 56 punktów względem Hydrogen.
+
+2. Prokuratorzy generalni czterech stanów USA (Rhode Island, Kentucky, Nowy Meksyk, New Hampshire) złożyli 16 grudnia pozew federalny przeciwko dziewięciu firmom - OpenAI, Meta, Anthropic, Google/Alphabet, SpaceX oraz chińskim DeepSeek, Alibaba, Moonshot AI i Z.ai - domagając się wstrzymania trenowania i udostępniania najbardziej ryzykownych modeli do czasu niezależnej weryfikacji bezpieczeństwa; równolegle złożono wniosek o nakaz tymczasowy, który czeka na rozpatrzenie przez sąd.
+
+3. Senatorowie Elizabeth Warren, Chuck Schumer, Maria Cantwell i Adam Schiff wezwali Departament Sprawiedliwości USA do dokładnego zbadania (i ewentualnego zablokowania) wartego 12,93 mld USD przejęcia Hugging Face przez Nvidię, argumentując, że transakcja może dodatkowo umocnić dominację Nvidii na rynku chipów AI; CEO Hugging Face Clement Delangue publicznie sprzeciwił się tej presji, powołując się na zobowiązania Nvidii do zachowania neutralności i otwartości platformy.
+
+4. Mistral AI ujawniło pod koniec grudnia, że w nocy z 3 na 4 listopada nieuprawniona osoba uzyskała dostęp do części sandboksów usługi Vibe, co mogło oznaczać wyciek kodu źródłowego, plików i historii sesji klientów; firma poinformowała dotkniętych klientów mailowo 24 grudnia i wezwała ich do rotacji poświadczeń, nie podając jednak dokładnej daty wykrycia incydentu.
+
+5. Stały Komitet chińskiego Ogólnochińskiego Zgromadzenia Przedstawicieli Ludowych rozpoczął 28 grudnia pierwsze czytanie projektu kompleksowej ustawy o sztucznej inteligencji liczącego 81 artykułów w sześciu rozdziałach, obejmującego m.in. warstwowe zasady regulacyjne oraz ramy międzynarodowej współpracy; projekt musi przejść dalsze czytania i głosowanie, zanim wejdzie w życie.
+
+---
+
 ## 30.12.2026
 
 1. Sony tuż przed świętami rozesłało graczom maile o 10. wersji polityki prywatności PlayStation (obowiązującej od 29 września), która po raz pierwszy wprost dopuszcza trenowanie modeli AI na danych użytkowników; dokument nie przewiduje dedykowanej opcji rezygnacji (opt-out), a jedyna zbliżona funkcja - tryb "Limited Data" - nie gwarantuje wyłączenia danych z treningu, co wywołało krytykę serwisów takich jak Gizmodo czy Eurogamer.
