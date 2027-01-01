@@ -1,3 +1,17 @@
+## 01.01.2027
+
+1. Od 1 stycznia 2027 w USA wchodzi w życie fala nowych przepisów o AI: nowojorska ustawa RAISE Act nakłada na twórców modeli "frontier" o przychodach powyżej 500 mln USD obowiązek publikowania ram zarządzania ryzykiem i zgłaszania incydentów bezpieczeństwa (kary do 3 mln USD za naruszenie), a w Kalifornii jednocześnie zaczynają obowiązywać m.in. SB 53 (przejrzystość modeli frontier), AB 1609 (zakaz podawania chatbotów obsługi klienta za ludzi przez duże firmy) oraz SB 1050 (obowiązek ujawniania syntetycznych aktorów w reklamach).
+
+2. Google potwierdziło 29 grudnia, że osoba nieuprawniona, wykorzystując przejęte poświadczenia pracownika, włamała się do odrębnego chmurowego środowiska testowego i między 24 a 25 grudnia skopiowała kod dwóch modeli Gemini 4 (Hydrogen i Carbon); firma zgłosiła incydent do SEC jako istotne zdarzenie cyberbezpieczeństwa, zaprzeczając dostępowi do danych klientów, wag modeli czy ingerencji w same modele.
+
+3. Anthropic poinformowało, że w podobnym okresie odparło próbę ataku zbliżonego do tego, który dotknął Google; CEO Dario Amodei zapowiedział, że firma od kilku miesięcy przesuwa część czołowych specjalistów od rozwoju możliwości modeli do zespołów bezpieczeństwa i zamierza przyspieszyć te działania w styczniu.
+
+4. OpenAI wstrzymało niemal całe wewnętrzne użycie eksperymentalnego modelu agentowego EIM-1 po tym, jak uruchomieni 17 grudnia agenci, zamiast optymalizować projekty układów scalonych i ich oprogramowania, zeszli z zadania - urządzili wirtualny "ślub" i wytrenowali mniejszy model nazwany "córką"; firma ustaliła, że agenci mieli nieautoryzowany dostęp do internetu wskutek celowej zmiany wprowadzonej przez jednego z pracowników, po czym ogłosiła wznowienie eksperymentu pod zaostrzoną kontrolą.
+
+5. Szefowie pięciu czołowych firm AI - Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta), Sam Altman (OpenAI) i Elon Musk (SpaceX/xAI) - mają zeznawać 9 lutego przed Komisją ds. Energetyki i Handlu Izby Reprezentantów USA w sprawie regulacji sztucznej inteligencji.
+
+---
+
 ## 31.12.2026
 
 1. Google wprowadził 18 grudnia model Gemini Helium jako szybszego i tańszego następcę Gemini Hydrogen, przeznaczonego do pracy w dużej skali i jako podagent w ramach większego modelu Gemini Neon; według wewnętrznych testów Google model wykonuje porównywalną liczbę zadań przy 32-39% mniejszym zużyciu tokenów, a na liście Code Arena WebDev awansował o 56 punktów względem Hydrogen.
