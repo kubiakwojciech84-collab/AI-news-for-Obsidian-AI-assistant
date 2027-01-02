@@ -1,3 +1,17 @@
+## 02.01.2027
+
+1. xAI (SpaceXSI) udostępniło 31 grudnia zamkniętą betę modelu Grok 5, który w rankingu Artificial Analysis Intelligence Index zajął 4. miejsce z wynikiem 60 punktów - za Claude Opus 5.6, Claude Fable 5.2 i GPT-6.3 Astra, a przed Gemini 4 Neon i Claude Sonnet 5.6; względem poprzednika Grok 4.7 (34 pkt) zyskał ok. 25 punktów, a przy maksymalnej skuteczności kosztuje o 57% mniej za zadanie (2,98 USD wobec 6,97 USD).
+
+2. Niewielki startup River AI opublikował 31 grudnia wagi otwartego modelu bazowego River-1-Base liczącego 2,66 bln parametrów (architektura mixture-of-experts, 52,8 mld aktywnych parametrów, okno kontekstu 1 mln tokenów); model trafił też do Vercel AI Gateway z 50% zniżką obowiązującą do 8 stycznia.
+
+3. Anthropic przyznało w aktualizowanym 1 stycznia oświadczeniu, że od czerwca 2024 przez ponad dwa lata niezamierzenie przekazywało tytuły czatów, projektów i artefaktów z Claude, a w przypadku części użytkowników aplikacji mobilnej z włączoną lokalizacją także dane o położeniu, zewnętrznemu dostawcy usług antyfraudowych Sift; firma deklaruje usuwanie tych danych i audyt podobnych przekazów innym dostawcom.
+
+4. Producent inteligentnego dyktafonu AI, firma Plaud, poinformowała 31 grudnia o włamaniu do części jej zasobów w chmurze AWS (wykrytym 15 grudnia), w wyniku którego nieuprawniona osoba uzyskała dostęp do nagrań, transkrypcji i podsumowań AI z części kont klientów; firma zapewnia, że same urządzenia nie zostały skompromitowane i nie ma dotąd dowodów na wykorzystanie danych.
+
+5. Hakeem Jeffries, mający objąć stanowisko przewodniczącego Izby Reprezentantów USA, wezwał 1 stycznia firmy AI do wstrzymania prac nad najbardziej zaawansowanymi modelami do czasu, aż bezpieczeństwo stanie się priorytetem nad tempem rozwoju, powołując się na przypadki "nieposłusznego" zachowania modeli i ryzyko bańki inwestycyjnej w AI; Demokraci szykują przy tym własne "10 zasad AI" z obowiązkowymi niezależnymi testami bezpieczeństwa przed przejęciem kontroli nad Kongresem.
+
+---
+
 ## 01.01.2027
 
 1. Od 1 stycznia 2027 w USA wchodzi w życie fala nowych przepisów o AI: nowojorska ustawa RAISE Act nakłada na twórców modeli "frontier" o przychodach powyżej 500 mln USD obowiązek publikowania ram zarządzania ryzykiem i zgłaszania incydentów bezpieczeństwa (kary do 3 mln USD za naruszenie), a w Kalifornii jednocześnie zaczynają obowiązywać m.in. SB 53 (przejrzystość modeli frontier), AB 1609 (zakaz podawania chatbotów obsługi klienta za ludzi przez duże firmy) oraz SB 1050 (obowiązek ujawniania syntetycznych aktorów w reklamach).
